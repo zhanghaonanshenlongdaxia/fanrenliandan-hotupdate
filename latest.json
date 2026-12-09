@@ -1,40 +1,23 @@
 {
   "_doc": "热更新清单 —— 设备拉这个文件；下载 pack.url 指的覆盖包",
-  "hot_version": 6,
+  "hot_version": 7,
   "app_version": "4.5.1",
   "commit": "98ac2edce59db10850074196b5c7a8a19750de8c",
   "dirty": true,
-  "built_at": "2026-12-09 22:51:43",
+  "built_at": "2026-12-09 23:03:07",
   "paths": [
     "data/",
     "assets/art/"
   ],
   "files": [
-    "assets/art/world/yaowanggu_map.png",
-    "assets/art/world/yaowanggu_map.png.import",
-    "data/achievements.json",
-    "data/adventure/monsters.json",
-    "data/cinematic/yaowang_finale.json",
-    "data/cinematic/yaowang_intro.json",
-    "data/cinematic/yaowang_trial3.json",
-    "data/dir_index.json",
     "data/hotupdate.json",
-    "data/npc_favor_benefits.json",
-    "data/skills.json",
-    "data/talents.json",
-    "data/ui_text.json",
-    "data/world.json",
-    "data/world_npcs.json",
-    "data/yaowang/quests.json",
-    "data/yaowang/refine.json",
-    "data/yaowang/taste.json",
-    "data/yaowang/traits.json"
+    "data/ui_text.json"
   ],
   "pack": {
     "name": "hotupdate.pck",
-    "size": 4557936,
-    "sha256": "0129a2419e3e127d6ae479de01f9f8cc3f04d6b3ad265460add529b3b2787edd",
-    "url": "https://raw.githubusercontent.com/zhanghaonanshenlongdaxia/fanrenliandan-hotupdate/main/hotupdate.pck"
+    "size": 16556,
+    "sha256": "69c9fff314d95ca4bb1a55f82430a0721fe3840eecb59f8e8ba36e0d932b23b0",
+    "url": "https://cdn.jsdelivr.net/gh/zhanghaonanshenlongdaxia/fanrenliandan-hotupdate@main/hotupdate.pck"
   },
   "note": "enabled=false = 这一版**不发热更新**（工具会直接退出，不生成任何东西）。paths = 白名单：只有这些路径下的改动会进热更包。想连脚本一起更就加 \"scripts/\"（改完要重启才完全生效）。pack_url = 覆盖包放在哪（{version} 会被替换成热更版本号），留空则清单里不带下载地址（只能手动侧载）。"
 }
