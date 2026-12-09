@@ -1,10 +1,10 @@
 {
   "_doc": "热更新清单 —— 设备拉这个文件；按 hot_version 升序把缺的包补齐",
-  "hot_version": 8,
-  "app_version": "4.5.1",
+  "hot_version": 9,
+  "app_version": "4.5.3",
   "commit": "98ac2edce59db10850074196b5c7a8a19750de8c",
   "dirty": true,
-  "built_at": "2026-12-09 23:07:32",
+  "built_at": "2026-12-09 23:27:24",
   "paths": [
     "data/",
     "assets/art/"
@@ -14,12 +14,20 @@
     "data/ui_text.json"
   ],
   "pack": {
-    "hot_version": 8,
+    "hot_version": 9,
     "name": "hotupdate.pck",
-    "size": 16556,
-    "sha256": "69c9fff314d95ca4bb1a55f82430a0721fe3840eecb59f8e8ba36e0d932b23b0",
-    "url": "https://cdn.jsdelivr.net/gh/zhanghaonanshenlongdaxia/fanrenliandan-hotupdate@main/hotupdate-8.pck"
+    "size": 16684,
+    "sha256": "b82fef880d21939835fb1859a686058eec855b3e0d681e41dd9600d7e81c1dc8",
+    "url": "https://cdn.jsdelivr.net/gh/zhanghaonanshenlongdaxia/fanrenliandan-hotupdate@main/hotupdate-9.pck"
   },
-  "history": [],
+  "history": [
+    {
+      "hot_version": 8,
+      "name": "hotupdate.pck",
+      "size": 16556,
+      "sha256": "69c9fff314d95ca4bb1a55f82430a0721fe3840eecb59f8e8ba36e0d932b23b0",
+      "url": "https://cdn.jsdelivr.net/gh/zhanghaonanshenlongdaxia/fanrenliandan-hotupdate@main/hotupdate-8.pck"
+    }
+  ],
   "note": "enabled=false = 这一版**不发热更新**（工具会直接退出，不生成任何东西）。paths = 白名单：只有这些路径下的改动会进热更包。想连脚本一起更就加 \"scripts/\"（改完要重启才完全生效）。pack_url = 覆盖包放在哪（{version} 会替换成热更版本号），留空则清单里不带下载地址（只能手动侧载）。"
 }
